@@ -2,21 +2,21 @@ import React from "react";
 
 const reviewsData = [
   {
-    name: "Anita, Mylapore",
+    name: "Abirami, Mylapore",
     rating: 5,
     date: "Sep 10",
     title: "Amazing Wedding Planning!",
     text: "The team organized our wedding perfectly. Every detail was flawless and guests loved it!"
   },
   {
-    name: "Rahul, velachery",
+    name: "Dharini, velachery",
     rating: 4,
     date: "Sep 12",
     title: "Great Experience",
     text: "Very professional and organized. Mehndi and Sangeet were beautifully arranged."
   },
   {
-    name: "Priya, T.nagar",
+    name: "Gayathri, T.nagar",
     rating: 5,
     date: "Sep 15",
     title: "Best Event Organizer",
@@ -37,7 +37,7 @@ const Reviews = () => {
         <div style={{ flex: "1", minWidth: "250px" }}>
           <h1 style={{ fontSize: "48px", margin: 0,color:"whitesmoke" }}>{averageRating}</h1>
           <div style={{ display: "flex", alignItems: "center", margin: "10px 0" }}>
-            <span style={{ color: "#00b894", fontSize: "24px",color:"wheat" }}>
+            <span style={{ color: "#00b894", fontSize: "24px", color:"wheat" }}>
               {"★".repeat(Math.round(averageRating))}
               {"☆".repeat(5 - Math.round(averageRating))}
             </span>
